@@ -1,4 +1,4 @@
-# Carpet Mod Settings
+
 ## accurateBlockPlacement
 Client can provide alternative block placement  
 * Type: `boolean`  
