@@ -325,8 +325,4 @@ Requires dragonEggBedrockBreaking to be set to true
 * Categories: `EXPERIMENTAL`, `EXTRAS`  
   
 
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 7.0.
-Use '--warning-mode all' to show the individual deprecation warnings.
-See https://docs.gradle.org/6.6.1/userguide/command_line_interface.html#sec:command_line_warnings
-
 
