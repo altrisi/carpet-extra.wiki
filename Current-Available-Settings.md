@@ -1,4 +1,3 @@
-
 # carpet-extra
 Extra Features for Carpet Mod
 
@@ -7,7 +6,6 @@ Use along side base [fabric-carpet](/gnembon/fabric-carpet) mod for the same min
 Due to how autoCraftingTable feature is implemented, it has been moved to [a standalone extension](/gnembon/carpet-autoCraftingTable).
 
 # Carpet Extra Features
-
 
 ## accurateBlockPlacement
 Client can provide alternative block placement  
